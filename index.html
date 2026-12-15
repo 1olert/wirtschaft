@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wieviel bringt frühes Sparen? – Projektarbeit Altersvorsorge</title>
+<meta name="description" content="Projektarbeit Wirtschaftslehre zum Thema ETF-Sparplan: Zinseszins, Risiken, Vergleich mit dem Altersvorsorgedepot und eine begründete Stellungnahme.">
+<meta name="author" content="Projektarbeit Wirtschaftslehre, Klasse HIE1A">
+<meta name="theme-color" content="#0f1e1a">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f1e1a'/%3E%3Cpath d='M14 44 L26 32 L34 40 L50 20' stroke='%23b04e26' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">AV</span>
+      <span class="brand-text">
+        <span>Altersvorsorge</span>
+        <em>Projektarbeit Wirtschaftslehre</em>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">
+      <span aria-hidden="true"></span> Menü
+    </button>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="index.html">Start</a>
+      <a href="rechner.html">Rechner</a>
+      <a href="vergleich.html">Vergleich</a>
+      <a href="quellen.html">Quellen</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Thema 4 · 3. Säule · Selbstvorsorge</p>
+          <h1>Wieviel bringt frühes, regelmäßiges Sparen am <span class="hl">Kapitalmarkt</span>?</h1>
+          <p class="hero-sub">
+            Eine Projektarbeit über ETF-Sparpläne: was sie leisten, was sie kosten,
+            welche Risiken bleiben – und ob sie für mich als Berufseinsteiger taugen.
+          </p>
+          <div class="hero-meta">
+            <span>Klasse HIE1A</span><span class="dot" aria-hidden="true"></span>
+            <span>Wirtschaftslehre</span><span class="dot" aria-hidden="true"></span>
+            <span>Stand: November 2026</span>
+          </div>
+          <p style="margin-top:1.6rem">
+            <a class="btn" href="#aufgabe-1">Zu den fünf Aufgaben <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn ghost" href="rechner.html" style="margin-left:.5rem">Rechner öffnen</a>
+          </p>
+        </div>
+
+        <aside class="hero-figure" aria-label="Kernzahl der Modellrechnung">
+          <p class="eyebrow" style="margin-bottom:.8rem">Modellrechnung</p>
+          <div class="big-number">
+            <span data-count="196000">196.000</span><span class="unit">€</span>
+          </div>
+          <p>
+            Endwert nach 45 Jahren bei 100 € im Monat und 5 % Jahresrendite.
+            Eingezahlt wurden nur 54.000 €.
+          </p>
+          <p style="font-size:.78rem;margin-top:.9rem;color:var(--ink-mute)">
+            Eigene Berechnung · Stand November 2026 · monatliche Verzinsung · vor Steuern
+          </p>
+        </aside>
+      </div>
+
+      <div class="kpis" style="margin-top:clamp(2rem,4vw,3.4rem)" data-reveal>
+        <div class="kpi">
+          <div class="k-label">Eingezahlt</div>
+          <div class="k-value"><span data-count="54000">54.000</span> €</div>
+          <div class="k-note">540 Monatsraten à 100 €</div>
+        </div>
+        <div class="kpi">
+          <div class="k-label">Davon Erträge</div>
+          <div class="k-value"><span data-count="142000">142.000</span> €</div>
+          <div class="k-note">rund 72 % des Endwerts</div>
+        </div>
+        <div class="kpi">
+          <div class="k-label">Kapitalhebel</div>
+          <div class="k-value">3,6×</div>
+          <div class="k-note">aus 1 € werden 3,60 €</div>
+        </div>
+        <div class="kpi">
+          <div class="k-label">Dauer</div>
+          <div class="k-value">45 Jahre</div>
+          <div class="k-note">Berufseinstieg bis Regelaltersgrenze</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AUSGANGSLAGE ================= -->
+  <section class="section-tight">
+    <div class="wrap">
+      <div class="split">
+        <div data-reveal>
+          <p class="eyebrow">Ausgangslage</p>
+          <h2 style="font-size:clamp(1.5rem,2.6vw,2rem)">Die gesetzliche Rente allein reicht nicht</h2>
+          <p>
+            Die gesetzliche Rentenversicherung ist ein Umlageverfahren: Die Beiträge der
+            Erwerbstätigen finanzieren unmittelbar die laufenden Renten. Der Beitragssatz liegt
+            bei <strong>18,6 %</strong>, das Rentenniveau soll bis 2031 mindestens
+            <strong>48 %</strong> betragen. Eine Standardrente nach 45 Durchschnittsjahren ergibt
+            seit Juli 2026 <strong>1.913,40 € brutto</strong> im Monat – bei einem Rentenwert von
+            42,52 € pro Entgeltpunkt.
+          </p>
+          <p>
+            Weil immer weniger Beitragszahler immer mehr Rentner finanzieren, sinkt die
+            Ersatzquote. Wer den Lebensstandard im Alter halten will, muss die Lücke selbst
+            schließen. Genau hier setzt die <strong>3. Säule</strong> an: freiwillige,
+            private Vorsorge – entweder staatlich gefördert (Altersvorsorgedepot) oder
+            eigenverantwortlich am Kapitalmarkt (ETF-Sparplan).
+          </p>
+        </div>
+
+        <div class="card d1" data-reveal>
+          <p class="c-label">Drei Säulen, ein Ziel</p>
+          <table style="min-width:0;font-size:.88rem">
+            <tbody>
+              <tr><td style="width:2.4rem" class="num">1.</td><td><strong>Gesetzliche Rente</strong><br><span class="muted">Umlagefinanziert, lebenslang, an Löhne gekoppelt</span></td></tr>
+              <tr><td class="num">2.</td><td><strong>Betriebliche Vorsorge</strong><br><span class="muted">über den Arbeitgeber, oft mit Zuschuss</span></td></tr>
+              <tr><td class="num">3.</td><td><strong>Private Vorsorge</strong><br><span class="muted">gefördert oder frei – Thema dieser Arbeit</span></td></tr>
+            </tbody>
+          </table>
+          <p class="muted" style="font-size:.8rem;margin-top:1rem">
+            Quellen: Deutsche Rentenversicherung, Bundesregierung (Stand Juli 2026)
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AUFGABEN-INDEX ================= -->
+  <section class="section-tight" style="padding-top:0">
+    <div class="wrap">
+      <nav class="task-index" aria-label="Die fünf Aufgaben">
+        <a href="#aufgabe-1"><span class="ti-no">01</span><span class="ti-t">Was ist ein ETF?</span></a>
+        <a href="#aufgabe-2"><span class="ti-no">02</span><span class="ti-t">Zinseszins</span></a>
+        <a href="#aufgabe-3"><span class="ti-no">03</span><span class="ti-t">Risiken</span></a>
+        <a href="#aufgabe-4"><span class="ti-no">04</span><span class="ti-t">ETF oder Förderung?</span></a>
+        <a href="#aufgabe-5"><span class="ti-no">05</span><span class="ti-t">Meine Position</span></a>
+      </nav>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= AUFGABE 1 ================= -->
+  <section id="aufgabe-1">
+    <div class="wrap">
+      <div class="task-head" data-reveal>
+        <span class="task-no">Aufgabe 01</span>
+        <h2 class="task-title">Was ist ein ETF – und warum eignet er sich besser als Einzelaktien, Zertifikate oder Kryptowährungen?</h2>
+      </div>
+
+      <div class="split">
+        <div data-reveal>
+          <p class="lede">
+            Ein <strong>ETF</strong> (Exchange Traded Fund) ist ein börsengehandelter
+            Indexfonds. Er bildet einen Index – etwa den MSCI World mit rund
+            1.300 Unternehmen aus 23 Industrieländern – mechanisch nach, statt einzelne
+            Aktien auszuwählen.
+          </p>
+          <p>
+            Rechtlich handelt es sich um <strong>Sondervermögen</strong>: Geht die
+            Fondsgesellschaft pleite, bleiben die enthaltenen Wertpapiere beim Anleger.
+            Das unterscheidet ETFs fundamental von Zertifikaten, die nur Schuldverschreibungen
+            des Emittenten sind.
+          </p>
+          <p>
+            Der entscheidende Vorteil liegt in der <strong>Breite</strong>. Wer eine einzelne
+            Aktie kauft, trägt das unternehmensspezifische Risiko vollständig. Wer 1.300
+            Unternehmen hält, „mittelt“ diese Schwankungen heraus; übrig bleibt das
+            Marktrisiko. Genau dieses Risiko wird am Kapitalmarkt bezahlt – das
+            Einzelrisiko dagegen nicht.
+          </p>
+          <p>
+            Weil kein Fondsmanager aktiv entscheiden muss, fallen die Kosten niedrig aus:
+            Ein MSCI-World-ETF kostet typischerweise <strong>0,05 % bis 0,25 % pro Jahr</strong>.
+            Aktive Fonds verlangen ein Vielfaches – und schlagen den Markt nach Kosten
+            mehrheitlich nicht dauerhaft.
+          </p>
+        </div>
+
+        <aside class="card dark" data-reveal>
+          <p class="c-label">Merksatz</p>
+          <p style="font-family:var(--serif);font-size:1.3rem;line-height:1.35;color:var(--white)">
+            „Ein ETF kauft nicht die Aktie, von der ich überzeugt bin –
+            sondern den Markt, von dem ich überzeugt bin.“
+          </p>
+          <p style="font-size:.85rem;margin-top:1rem;color:rgba(255,253,249,.65)">
+            Der Verzicht auf eine Einzelmeinung ist kein Nachteil, sondern das
+            eigentliche Produktversprechen: Rendite ohne Prognose.
+          </p>
+        </aside>
+      </div>
+
+      <div class="table-wrap" style="margin-top:2rem" data-reveal>
+        <table>
+          <caption>Vier Anlageformen im Vergleich – Bewertung aus Sicht der Altersvorsorge · Stand November 2026</caption>
+          <thead>
+            <tr>
+              <th style="width:22%">Kriterium</th>
+              <th>Breiter ETF</th>
+              <th>Einzelaktie</th>
+              <th>Knock-out-Zertifikat</th>
+              <th>Kryptowährung</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Streuung</strong></td>
+              <td class="t-good">sehr hoch (1.300+ Titel)</td>
+              <td class="t-bad">gering (1 Unternehmen)</td>
+              <td>vom Basiswert abhängig</td>
+              <td>hoch, aber stark gleichgerichtet</td>
+            </tr>
+            <tr>
+              <td><strong>Kosten</strong></td>
+              <td class="t-good">0,05–0,25 % p. a.</td>
+              <td>Ordergebühren, ggf. Depotgebühr</td>
+              <td class="t-bad">Hebel, Spread, Finanzierungskosten</td>
+              <td class="t-bad">Börsen- und Verwahrkosten</td>
+            </tr>
+            <tr>
+              <td><strong>Totalverlust möglich?</strong></td>
+              <td class="t-good">nein, nur Kursverlust</td>
+              <td class="t-mid">ja, bei Insolvenz</td>
+              <td class="t-bad">ja, bei Knock-out</td>
+              <td class="t-bad">ja, theoretisch bis 0</td>
+            </tr>
+            <tr>
+              <td><strong>Emittentenrisiko</strong></td>
+              <td class="t-good">nein (Sondervermögen)</td>
+              <td class="t-good">nein</td>
+              <td class="t-bad">ja (Schuldverschreibung)</td>
+              <td class="t-mid">Verwahr- und Plattformrisiko</td>
+            </tr>
+            <tr>
+              <td><strong>Planbarkeit</strong></td>
+              <td class="t-good">hoch, regelbasiert</td>
+              <td class="t-bad">abhängig von Recherche</td>
+              <td class="t-bad">kurzfristig, spekulativ</td>
+              <td class="t-bad">sehr gering</td>
+            </tr>
+            <tr>
+              <td><strong>Eignung Altersvorsorge</strong></td>
+              <td class="t-good">Kernbaustein</td>
+              <td class="t-mid">Beimischung</td>
+              <td class="t-bad">nicht geeignet</td>
+              <td class="t-bad">höchstens Beimischung</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure class="viz" data-reveal>
+        <div class="viz-grid">
+          <div class="viz-item">
+            <div class="dotgrid" data-dots="one" aria-hidden="true"></div>
+            <p class="viz-cap"><strong>Einzelaktie:</strong> Ein Unternehmen trägt 100 % des Risikos. Ein falscher Wert vernichtet den gesamten Einsatz.</p>
+          </div>
+          <div class="viz-item">
+            <div class="dotgrid" data-dots="many" aria-hidden="true"></div>
+            <p class="viz-cap"><strong>Welt-ETF:</strong> Rund 1.300 Unternehmen, jedes mit etwa 0,1 % Gewicht. Der Ausfall eines Unternehmens bewegt das Depot kaum.</p>
+          </div>
+        </div>
+        <figcaption>Schematische Darstellung · 100 Kästchen entsprechen 100 % des Depotwerts</figcaption>
+      </figure>
+
+      <div class="grid g2" style="margin-top:2rem">
+        <div class="card" data-reveal>
+          <h3>Warum Zertifikate ausscheiden</h3>
+          <p>
+            Ein Knock-out-Zertifikat ist ein <strong>Hebelprodukt</strong>. Es reagiert
+            überproportional auf Kursbewegungen und wird wertlos, sobald eine bestimmte
+            Schwelle berührt wird – unabhängig davon, wohin sich der Markt danach entwickelt.
+            Für einen 40-Jahres-Horizont ist das strukturell ungeeignet: Ein einziges
+            schlechtes Wochenende kann die gesamte Vorsorge löschen.
+          </p>
+          <p class="muted" style="font-size:.88rem">
+            Zusätzlich trägt der Anleger das <strong>Emittentenrisiko</strong>:
+            Das Zertifikat ist kein Sondervermögen, sondern eine Schuld des Herausgebers.
+          </p>
+        </div>
+        <div class="card" data-reveal>
+          <h3>Warum Krypto nicht die Basis sein kann</h3>
+          <p>
+            Kryptowährungen haben keinen Cashflow und keinen bewertbaren Ertrag – ihr Preis
+            folgt allein aus Angebot und Nachfrage. Kurseinbrüche von 70 bis 80 % sind
+            mehrfach vorgekommen. Wer im Ruhestand auf dieses Geld angewiesen ist, kann
+            einen solchen Einbruch nicht aussitzen.
+          </p>
+          <p class="muted" style="font-size:.88rem">
+            Als kleine Beimischung mit Geld, dessen Verlust man verkraftet, ist das
+            vertretbar – als Altersvorsorge nicht.
+          </p>
+        </div>
+      </div>
+
+      <p class="note" style="margin-top:2rem">
+        <span class="n-label">Zwischenfazit Aufgabe 1</span>
+        Der ETF ist kein Renditeversprechen, sondern ein <strong>kostengünstiger,
+        breit gestreuter und rechtlich sicherer Zugang zum Kapitalmarkt</strong>.
+        Genau diese drei Eigenschaften braucht Altersvorsorge – Einzelaktien, Zertifikate
+        und Krypto erfüllen sie nicht zuverlässig.
+      </p>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= AUFGABE 2 ================= -->
+  <section id="aufgabe-2">
+    <div class="wrap">
+      <div class="task-head" data-reveal>
+        <span class="task-no">Aufgabe 02</span>
+        <h2 class="task-title">Der Zinseszins: Warum die Zeit mehr zählt als die Sparrate</h2>
+      </div>
+
+      <div class="split even">
+        <div data-reveal>
+          <p class="lede">
+            Beim Sparen am Kapitalmarkt wirkt nicht nur der Zins auf das eingezahlte Geld,
+            sondern auch der Zins auf die bereits erzielten Erträge. Dieser
+            <strong>Zinseszinseffekt</strong> ist der eigentliche Motor der Altersvorsorge.
+          </p>
+          <p>
+            Formal gilt für eine monatliche Rate <em>r</em>, einen Monatszins <em>i</em>
+            und <em>n</em> Monate:
+          </p>
+          <div style="background:var(--white);border:1px solid var(--line-soft);padding:1rem 1.2rem;margin:1.2rem 0;overflow-x:auto">
+            <span class="num" style="font-size:1.02rem;white-space:nowrap">
+              K<sub>n</sub> = r · ((1 + i)<sup>n</sup> − 1) / i
+            </span>
+          </div>
+          <p>
+            Bei 5 % effektiver Jahresrendite beträgt der Monatszins
+            i = 1,05<sup>1/12</sup> − 1 ≈ 0,407 %. Über 540 Monate ergibt sich:
+          </p>
+          <div style="background:var(--white);border:1px solid var(--line-soft);padding:1rem 1.2rem;margin:1.2rem 0;overflow-x:auto">
+            <span class="num" style="font-size:1.02rem;white-space:nowrap">
+              K<sub>540</sub> = 100 · (1,00407<sup>540</sup> − 1) / 0,00407 ≈ 196.000 €
+            </span>
+          </div>
+          <p>
+            Von den 196.000 € stammen nur <strong>54.000 €</strong> aus eigener Tasche.
+            Die übrigen <strong>142.000 €</strong> sind Erträge – und davon ein großer Teil
+            Zinsen auf Zinsen.
+          </p>
+        </div>
+
+        <div class="chart-card" data-reveal>
+          <div class="chart-head">
+            <div>
+              <h3>100 € im Monat, 45 Jahre</h3>
+              <div class="sub">5 % p. a. effektiv, ohne Kosten und Steuern</div>
+            </div>
+            <div class="legend">
+              <span><i style="background:#5f7069"></i>Eingezahlt</span>
+              <span><i style="background:#b04e26"></i>Depotwert</span>
+            </div>
+          </div>
+          <div class="chart" id="mini-chart"></div>
+        </div>
+      </div>
+
+      <div class="grid g3" style="margin-top:2.4rem">
+        <div class="card flat" data-reveal style="border-top:1px solid var(--line)">
+          <p class="c-label">Nach 15 Jahren</p>
+          <p style="font-family:var(--serif);font-size:1.7rem;margin-bottom:.2rem">26.500 €</p>
+          <p class="muted" style="font-size:.88rem">18.000 € eingezahlt · 8.500 € Ertrag</p>
+        </div>
+        <div class="card flat" data-reveal style="border-top:1px solid var(--line)">
+          <p class="c-label">Nach 30 Jahren</p>
+          <p style="font-family:var(--serif);font-size:1.7rem;margin-bottom:.2rem">81.500 €</p>
+          <p class="muted" style="font-size:.88rem">36.000 € eingezahlt · 45.500 € Ertrag</p>
+        </div>
+        <div class="card flat" data-reveal style="border-top:1px solid var(--line)">
+          <p class="c-label">Nach 45 Jahren</p>
+          <p style="font-family:var(--serif);font-size:1.7rem;margin-bottom:.2rem">196.000 €</p>
+          <p class="muted" style="font-size:.88rem">54.000 € eingezahlt · 142.000 € Ertrag</p>
+        </div>
+      </div>
+
+      <p class="note teal" style="margin-top:2rem" data-reveal>
+        <span class="n-label">Nachgerechnet</span>
+        Die Aufgabenstellung nennt für 45 Jahre rund 196.000 € und für 30 Jahre rund
+        81.500 €. Beide Werte lassen sich mit <strong>5 % effektiver Jahresrendite und
+        monatlicher Verzinsung</strong> exakt reproduzieren (195.993 € bzw. 81.538 €).
+        Gegengeprüft habe ich das zusätzlich mit dem <strong>Sparplanrechner von
+        Finanztip</strong> (abgerufen am 14.12.2026); die Abweichung liegt im
+        Rundungsbereich. Die Modellannahme ist also konsistent – und sie zeigt:
+        In den letzten 15 Jahren entstehen mehr Erträge als in den ersten 30.
+      </p>
+
+      <div class="grid g2" style="margin-top:2.4rem;align-items:start">
+        <div data-reveal>
+          <h3>Der größte Feind heißt „Kosten“</h3>
+          <p>
+            Eine Rendite von 5 % ist eine Bruttorendite. Fonds- und Depotkosten werden
+            jährlich abgezogen und mindern damit nicht nur die Rendite, sondern auch alle
+            künftigen Zinseszinsen. Der Effekt ist über 45 Jahre dramatisch:
+          </p>
+          <div class="table-wrap">
+            <table>
+              <caption>Endwert bei 100 €/Monat über 45 Jahre, 5 % Bruttorendite · Stand November 2026</caption>
+              <thead>
+                <tr><th>Jahreskosten</th><th class="r">Netto-Rendite</th><th class="r">Endwert</th><th class="r">Verlust</th></tr>
+              </thead>
+              <tbody>
+                <tr class="row-em"><td>0,20 % (ETF)</td><td class="r">4,79 %</td><td class="r"><strong>184.600 €</strong></td><td class="r">–</td></tr>
+                <tr><td>1,00 %</td><td class="r">3,95 %</td><td class="r">145.900 €</td><td class="r t-bad">−38.700 €</td></tr>
+                <tr><td>1,50 %</td><td class="r">3,43 %</td><td class="r">126.400 €</td><td class="r t-bad">−58.200 €</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="muted" style="font-size:.8rem;margin-top:.7rem">Eigene Berechnung, gerundet. Netto-Rendite = (1 + 5 %) · (1 − Kosten) − 1, monatliche Verzinsung.</p>
+        </div>
+
+        <div data-reveal>
+          <h3>Warum der Effekt unterschätzt wird</h3>
+          <p>
+            Der Zinseszins wirkt nicht linear, sondern exponentiell – und exponentielles
+            Wachstum ist anschaulich kaum greifbar. Die Grafik oben zeigt es: Bis etwa
+            Jahr 25 verläuft die Kurve fast flach, danach steigt sie steil an.
+          </p>
+          <p>
+            Genau deshalb ist der häufigste Fehler nicht eine zu niedrige Sparrate,
+            sondern ein zu später Beginn. Wer mit 20 statt mit 30 Jahren anfängt,
+            gewinnt zehn Jahre – und damit einen Großteil des Endvermögens.
+          </p>
+          <p style="margin-top:1.4rem">
+            <a class="link-more" href="rechner.html">Im Rechner selbst ausprobieren →</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= AUFGABE 3 ================= -->
+  <section id="aufgabe-3">
+    <div class="wrap">
+      <div class="task-head" data-reveal>
+        <span class="task-no">Aufgabe 03</span>
+        <h2 class="task-title">Welche Risiken bleiben – und warum hilft ein langer Horizont, ohne sie zu beseitigen?</h2>
+      </div>
+
+      <p class="lede measure" data-reveal>
+        Ein ETF-Sparplan ist keine sichere Anlage. Er verschiebt das Risiko nur:
+        weg vom Einzelunternehmen, hin zum Gesamtmarkt. Sechs Risiken sind für die
+        Altersvorsorge besonders relevant.
+      </p>
+
+      <div class="grid g3" style="margin-top:2rem">
+        <div class="card" data-reveal>
+          <p class="c-label">01 · Marktrisiko</p>
+          <h3 class="h-sm">Kurse können jahrelang fallen</h3>
+          <p style="font-size:.92rem">
+            Der MSCI World verlor in der Finanzkrise rund 54 %, nach dem Platzen der
+            Dotcom-Blase rund 55 %. Solche Phasen dauerten mehrere Jahre – nicht Monate.
+          </p>
+        </div>
+        <div class="card" data-reveal>
+          <p class="c-label">02 · Timingrisiko</p>
+          <h3 class="h-sm">Der Einstiegszeitpunkt zählt</h3>
+          <p style="font-size:.92rem">
+            Wer kurz vor einem Einbruch einsteigt und kurz danach verkauft, realisiert den
+            Verlust. Bei einem Sparplan verteilt sich der Einstieg – das mindert, aber
+            ersetzt keine Geduld.
+          </p>
+        </div>
+        <div class="card" data-reveal>
+          <p class="c-label">03 · Klumpen- und Währungsrisiko</p>
+          <h3 class="h-sm">„Welt“ ist nicht gleich Welt</h3>
+          <p style="font-size:.92rem">
+            Im MSCI World stammen rund 70 % des Gewichts aus den USA, ein großer Teil der
+            Erträge fällt in US-Dollar an. Ein starker Euro senkt die Rendite in Euro.
+          </p>
+        </div>
+        <div class="card" data-reveal>
+          <p class="c-label">04 · Kosten- und Produktrisiko</p>
+          <h3 class="h-sm">Nicht jeder ETF ist ein guter ETF</h3>
+          <p style="font-size:.92rem">
+            Thesaurierend oder ausschüttend, Irland oder Luxemburg, physisch oder per Swap:
+            Unterschiede bei Kosten, Steuern und Konstruktion wirken über Jahrzehnte.
+          </p>
+        </div>
+        <div class="card" data-reveal>
+          <p class="c-label">05 · Verhaltensrisiko</p>
+          <h3 class="h-sm">Der Gegner sitzt im Kopf</h3>
+          <p style="font-size:.92rem">
+            In Crashs verkaufen viele genau dann, wenn es teuer ist. Ein täglich verfügbares
+            Depot verführt zudem zum Eingreifen. Disziplin ist die wichtigste „Anlageklasse“.
+          </p>
+        </div>
+        <div class="card" data-reveal>
+          <p class="c-label">06 · Politischer Rahmen</p>
+          <h3 class="h-sm">Steuern sind keine Konstante</h3>
+          <p style="font-size:.92rem">
+            Abgeltungsteuer, Teilfreistellung und Vorabpauschale können sich ändern.
+            Langfristige Planung muss Puffer für regulatorische Änderungen lassen.
+          </p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:3rem">
+        <div data-reveal>
+          <h3>Warum ein langer Horizont wirklich hilft</h3>
+          <p>
+            Die jährliche Schwankungsbreite eines Aktienmarktes ist hoch. Mit längerer
+            Haltedauer sinkt jedoch die <strong>Schwankung der durchschnittlichen
+            Jahresrendite</strong> – sie nimmt etwa mit der Wurzel der Zeit ab. Aus
+            ±30 % in einem Jahr werden über 20 Jahre deutlich engere Bandbreiten.
+          </p>
+          <p>
+            Hinzu kommt der <strong>Kostendurchschnittseffekt</strong>: Bei einem Sparplan
+            kauft man in teuren Phasen weniger Anteile, in billigen mehr. Der
+            Durchschnittspreis liegt dadurch unter dem Durchschnitt der Kurse.
+          </p>
+          <p>
+            Und schließlich: Nach einem Einbruch muss die Erholung nicht „aufgeholt“ werden –
+            sie wirkt auf einen bereits größeren Kapitalstock. Wer durchhält, profitiert
+            überproportional von der anschließenden Erholung.
+          </p>
+        </div>
+
+        <div data-reveal>
+          <h3>Wo die Grenze liegt</h3>
+          <p>
+            Ein langer Horizont <em>reduziert</em> das Risiko, er <em>eliminiert</em> es
+            nicht. Drei Gründe:
+          </p>
+          <ul style="padding-left:1.1rem">
+            <li style="margin-bottom:.6rem">
+              <strong>Renditen sind nicht unabhängig.</strong> Ein schlechtes Jahrzehnt
+              kann ein gutes vorheriges nicht ausgleichen.
+            </li>
+            <li style="margin-bottom:.6rem">
+              <strong>Der Startpunkt bleibt Zufall.</strong> Wer 1999 begann, musste
+              den Einbruch bis 2003 mit rund −55 % voll mitnehmen und stand erst Jahre
+              später wieder über seinem Einsatz.
+            </li>
+            <li style="margin-bottom:.6rem">
+              <strong>Das Ende zählt.</strong> Wer im Ruhestand entnehmen muss, verkauft
+              womöglich mitten im Abschwung – das ist das eigentliche Rentenrisiko.
+            </li>
+          </ul>
+          <p style="margin-top:1rem">
+            Deshalb ist ein ETF-Sparplan ein <strong>Baustein</strong>, kein Ersatz für
+            Rücklagen und gesetzliche Rente.
+          </p>
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top:2.4rem" data-reveal>
+        <table>
+          <caption>Typische Einbrüche des MSCI World (ca.-Werte, in USD) · Stand November 2026</caption>
+          <thead>
+            <tr><th>Zeitraum</th><th>Anlass</th><th class="r">Rückgang</th><th>Was das für Sparer heißt</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1973–1974</td><td>Ölkrise</td><td class="r t-bad">−45 %</td><td>Auch ein Weltindex kann über Jahre fallen.</td></tr>
+            <tr><td>2000–2003</td><td>Dotcom-Blase</td><td class="r t-bad">−55 %</td><td>Auf einen Boom folgt Ernüchterung – ohne Vorwarnung.</td></tr>
+            <tr><td>2007–2009</td><td>Finanzkrise</td><td class="r t-bad">−54 %</td><td>Wer im Tief verkauft, macht den Buchverlust endgültig.</td></tr>
+            <tr><td>2020</td><td>Corona</td><td class="r t-bad">−34 %</td><td>Ein Crash kann Wochen dauern – die Erholung auch.</td></tr>
+            <tr><td>2022</td><td>Zinswende</td><td class="r t-bad">−27 %</td><td>Steigende Zinsen belasten Aktien und Anleihen gleichzeitig.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="font-size:.8rem;margin-top:.7rem">
+        Gerundete Größenordnungen, eigene Zusammenstellung. Vergangene Kurse sind keine Prognose.
+      </p>
+
+      <div class="pc" style="margin-top:2.4rem" data-reveal>
+        <div class="pro">
+          <h4><span class="sign" aria-hidden="true">+</span> Was für den ETF-Sparplan spricht</h4>
+          <ul>
+            <li>Breite Streuung zu sehr niedrigen Kosten</li>
+            <li>Kein Emittentenrisiko, Sondervermögen</li>
+            <li>Jederzeit verfügbar, keine Vertragsbindung</li>
+            <li>Transparente, regelbasierte Anlage ohne Prognose</li>
+            <li>Funktioniert bereits mit kleinen Beträgen ab 1 €</li>
+          </ul>
+        </div>
+        <div class="con">
+          <h4><span class="sign" aria-hidden="true">−</span> Was dagegen spricht</h4>
+          <ul>
+            <li>Keine Garantie, keine Mindestrendite</li>
+            <li>Kurze Horizonte können dauerhaft ins Minus führen</li>
+            <li>Erfordert Disziplin in Crashs</li>
+            <li>Keine staatliche Förderung</li>
+            <li>Volle Verfügbarkeit verleitet zum Eingreifen</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= AUFGABE 4 ================= -->
+  <section id="aufgabe-4">
+    <div class="wrap">
+      <div class="task-head" data-reveal>
+        <span class="task-no">Aufgabe 04</span>
+        <h2 class="task-title">ETF-Sparplan oder gefördertes Altersvorsorgedepot?</h2>
+      </div>
+
+      <div class="split">
+        <div data-reveal>
+          <p class="lede">
+            Ab 1. Januar 2027 löst das <strong>Altersvorsorgedepot</strong> die Riester-Rente
+            als Förderprodukt für Neuverträge ab – bestehende Riester-Verträge bleiben
+            unverändert. Es kombiniert, was vorher getrennt war: ETF-Sparen und
+            staatliche Zulage.
+          </p>
+          <p>
+            Die Förderung ist degressiv gestaffelt: <strong>50 %</strong> auf die ersten
+            360 € Eigenbeitrag im Jahr, <strong>25 %</strong> auf jeden weiteren Euro bis
+            1.800 €. Die maximale Grundzulage liegt damit bei <strong>540 € jährlich</strong>
+            – das sind 30 % der eingezahlten 1.800 €. Wer vor dem 25. Geburtstag
+            abschließt, erhält zusätzlich einen einmaligen
+            <strong>Berufseinsteigerbonus von 200 €</strong>; pro Kind sind bis zu 300 €
+            Kinderzulage möglich.
+          </p>
+          <p>
+            Das klingt nach einem klaren Sieg für das Depot. Der Haken liegt in der
+            <strong>Besteuerung</strong>: Die Zulage ist kein Geschenk, sondern ein
+            Steuerstundungsmodell. In der Auszahlung wird die <em>gesamte</em> Leistung
+            mit dem persönlichen Steuersatz versteuert – beim normalen ETF-Sparplan nur
+            der Gewinn, und davon dank 30 % Teilfreistellung effektiv 18,46 %.
+          </p>
+        </div>
+
+        <aside class="card" data-reveal>
+          <p class="c-label">Förderlogik in einem Satz</p>
+          <p style="font-family:var(--serif);font-size:1.22rem;line-height:1.4">
+            Der Staat gibt 30 Cent pro Euro – verlangt dafür aber, dass das Geld bis 65
+            liegen bleibt und die Auszahlung voll versteuert wird.
+          </p>
+          <p class="muted" style="font-size:.85rem;margin-top:1rem">
+            Förderquote bei 1.800 € Eigenbeitrag: 540 € Zulage = 30 %.
+            Bei 360 € Eigenbeitrag: 180 € Zulage = 50 %.
+          </p>
+        </aside>
+      </div>
+
+      <div class="table-wrap" style="margin-top:2rem" data-reveal>
+        <table>
+          <caption>Direktvergleich der beiden Wege (Stand November 2026)</caption>
+          <thead>
+            <tr><th style="width:24%">Merkmal</th><th>ETF-Sparplan (ungefördert)</th><th>Altersvorsorgedepot (ab 2027)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Staatliche Förderung</strong></td><td class="t-bad">keine</td><td class="t-good">bis 540 €/Jahr + Bonus</td></tr>
+            <tr><td><strong>Kosten</strong></td><td class="t-good">ca. 0,05–0,25 % p. a.</td><td>max. 1,0 % p. a. (Standarddepot)</td></tr>
+            <tr><td><strong>Anlageform</strong></td><td>frei wählbar, auch Einzelaktien</td><td>Fonds/ETFs, Garantieprodukt optional</td></tr>
+            <tr><td><strong>Verfügbarkeit</strong></td><td class="t-good">jederzeit</td><td class="t-bad">frühestens mit 65</td></tr>
+            <tr><td><strong>Besteuerung</strong></td><td>nur Gewinn, effektiv 18,46 %</td><td class="t-bad">gesamte Leistung des geförderten Teils, persönlicher Satz</td></tr>
+            <tr><td><strong>Steuerliche Freibeträge</strong></td><td>1.000 € Sparerpauschbetrag</td><td class="t-bad">keine Teilfreistellung</td></tr>
+            <tr><td><strong>Vererbbarkeit</strong></td><td class="t-good">vollständig</td><td>eingeschränkt (Vertragslösung)</td></tr>
+            <tr><td><strong>Mindestbeitrag</strong></td><td>ab 1 €/Monat</td><td>120 €/Jahr</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid g2" style="margin-top:2.4rem;align-items:start">
+        <div data-reveal>
+          <h3>Warum Riester gescheitert ist</h3>
+          <p>
+            Die Riester-Rente von 2002 verband hohe Abschlusskosten, eine
+            Beitragsgarantie und komplizierte Regeln. Die Garantie zwang die Anbieter in
+            sichere Zinsen – und damit in niedrige Renditen. Junge Sparer zahlten
+            jahrelang Kosten, bevor der Vertrag überhaupt im Plus war.
+          </p>
+          <p>
+            Das neue Depot verzichtet auf die Garantiepflicht und deckelt die Kosten.
+            Genau diese beiden Änderungen adressieren die zwei größten Schwachstellen.
+          </p>
+        </div>
+        <div data-reveal>
+          <h3>Was in der Rechnung herauskommt</h3>
+          <p>
+            Bei 1.800 € Eigenbeitrag pro Jahr, 40 Jahren und 5 % Bruttorendite liegt das
+            geförderte Depot nominal vorn – die Zulage wirkt sofort wie eine Rendite von
+            30 %. Nach Steuern schrumpft der Vorsprung jedoch, und bei hohem
+            Grenzsteuersatz kann der flexible ETF-Sparplan gleichziehen oder gewinnen.
+          </p>
+          <p>
+            Die vollständige Modellrechnung mit drei Steuerannahmen steht auf der
+            Vergleichsseite.
+          </p>
+          <p style="margin-top:1.2rem">
+            <a class="link-more" href="vergleich.html">Zur Modellrechnung →</a>
+          </p>
+        </div>
+      </div>
+
+      <p class="note" style="margin-top:2.4rem" data-reveal>
+        <span class="n-label">Zwischenfazit Aufgabe 4</span>
+        Die Zulage ist am attraktivsten, wenn der Eigenbeitrag <strong>zwischen 360 € und
+        1.800 €</strong> liegt und das persönliche Steuerniveau im Alter niedrig ist.
+        Für maximale Flexibilität und niedrige Kosten bleibt der ETF-Sparplan besser.
+        <strong>Sinnvoll ist die Kombination</strong> – nicht die Entscheidung für eines von beiden.
+      </p>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= AUFGABE 5 ================= -->
+  <section id="aufgabe-5">
+    <div class="wrap">
+      <div class="task-head" data-reveal>
+        <span class="task-no">Aufgabe 05</span>
+        <h2 class="task-title">Wieviel bringt frühes Sparen – und was ist für mich realistisch?</h2>
+      </div>
+
+      <div class="split">
+        <div data-reveal>
+          <p class="lede">
+            Meine Antwort auf die Kernfrage: Früh sparen bringt vor allem
+            <strong>Zeit</strong> – und Zeit ist der einzige Faktor, den man nicht
+            nachkaufen kann. Der Betrag ist zweitrangig, der Beginn nicht.
+          </p>
+          <p>
+            Drei Argumente tragen diese Einschätzung. <strong>Erstens</strong> wirkt der
+            Zinseszins exponentiell: Die letzten Jahre tragen überproportional. Wer mit
+            16 statt mit 26 beginnt, gewinnt nicht 10 % mehr Zeit, sondern einen Großteil
+            des Endvermögens. <strong>Zweitens</strong> sind kleine Beträge psychologisch
+            leichter durchzuhalten als große – 25 € im Monat sind auch in der Ausbildung
+            machbar. <strong>Drittens</strong> lernt man den Umgang mit Kursschwankungen
+            nur, wenn man sie mit eigenem Geld erlebt.
+          </p>
+          <p>
+            Gleichzeitig wäre es unseriös, den ETF als sicheren Weg darzustellen. Wer in
+            fünf Jahren Geld braucht, gehört nicht in Aktien. Und wer nach einem Crash
+            verkauft, hat den Zinseszins bereits verloren.
+          </p>
+        </div>
+
+        <div class="card dark" data-reveal>
+          <p class="c-label">Mein Fazit in drei Sätzen</p>
+          <p style="font-family:var(--serif);font-size:1.15rem;line-height:1.5;color:rgba(255,253,249,.92)">
+            1. Früh anfangen schlägt hoch einzahlen.
+          </p>
+          <p style="font-family:var(--serif);font-size:1.15rem;line-height:1.5;color:rgba(255,253,249,.92)">
+            2. Ein breiter ETF ist das beste Werkzeug, das ich mir mit 25 € im Monat leisten kann.
+          </p>
+          <p style="font-family:var(--serif);font-size:1.15rem;line-height:1.5;color:rgba(255,253,249,.92);margin-bottom:0">
+            3. Förderung nimmt man mit – aber nur, wenn man das Geld bis 65 nicht braucht.
+          </p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:3rem" data-reveal>Mein realistischer Plan</h3>
+      <ol class="steps" style="margin-top:1.4rem;max-width:var(--measure)" data-reveal>
+        <li>
+          <h4>Rücklage aufbauen, bevor investiert wird</h4>
+          <p>Drei Monatsausgaben auf einem Tagesgeldkonto. Ohne diesen Puffer wird aus
+             jedem Notfall ein Zwangsverkauf im schlechten Moment.</p>
+        </li>
+        <li>
+          <h4>Mit einem kleinen Dauerauftrag starten</h4>
+          <p>25 € im Monat in einen breiten Welt-ETF (MSCI World oder FTSE All-World),
+             thesaurierend, Fondssitz Irland, Kosten unter 0,25 %. Automatisch am Monatsanfang.</p>
+        </li>
+        <li>
+          <h4>Ab 2027 die Zulage mitnehmen</h4>
+          <p>Mindestens 120 € im Jahr ins Altersvorsorgedepot einzahlen, um die Zulage nicht
+             zu verlieren – und den Berufseinsteigerbonus von 200 € vor dem 25. Geburtstag
+             sichern. Das ist die höchste Rendite, die ich sicher bekomme.</p>
+        </li>
+        <li>
+          <h4>Im Beruf die betriebliche Vorsorge prüfen</h4>
+          <p>Sobald ich angestellt bin: Angebot des Arbeitgebers ansehen. Mindestens 15 %
+             Zuschuss auf die Entgeltumwandlung sind gesetzlich vorgeschrieben, wenn
+             Sozialabgaben gespart werden.</p>
+        </li>
+        <li>
+          <h4>Jährlich prüfen, nicht täglich</h4>
+          <p>Ein Termin im Jahr für Kosten, Aufteilung und Ziele. Tägliche Kontrolle führt
+             zu Eingriffen, und Eingriffe kosten Rendite.</p>
+        </li>
+      </ol>
+
+      <p class="note" style="margin-top:2rem" data-reveal>
+        <span class="n-label">Grenzen meiner Einschätzung</span>
+        Meine Rechnung unterstellt 5 % Rendite pro Jahr. Das ist eine Annahme, keine
+        Zusage. Real können 15 Jahre mit null Rendite dazwischenliegen. Mein Plan
+        funktioniert deshalb nur, solange ich das Geld nicht brauche – und genau das ist
+        die Bedingung, die ich erfüllen muss.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= FAZIT ================= -->
+  <section id="fazit" style="background:var(--ink);color:rgba(255,253,249,.82);margin-top:var(--step)">
+    <div class="wrap">
+      <div class="split" style="align-items:center">
+        <div data-reveal>
+          <p class="eyebrow on-dark">Fazit</p>
+          <h2 style="color:var(--white);font-size:clamp(1.8rem,4vw,3rem)">
+            Frühes Sparen bringt keine Garantie – aber den einzigen Vorsprung, den man
+            nicht kaufen kann.
+          </h2>
+          <p style="font-size:1.05rem;max-width:52ch">
+            Aus 54.000 € werden bei 5 % Jahresrendite rund 196.000 €. Dieser Effekt ist
+            mathematisch, nicht spekulativ. Ob er eintritt, hängt an zwei Dingen, die ich
+            selbst steuere: dass ich früh anfange und dass ich in schlechten Jahren
+            durchhalte. Der ETF liefert dafür das Werkzeug, die Förderung liefert den
+            Zusatzertrag, die gesetzliche Rente liefert das Fundament.
+          </p>
+          <p style="font-size:.82rem;color:rgba(255,253,249,.55);margin-top:1.5rem">
+            Dies ist meine begründete persönliche Einschätzung im Rahmen einer
+            Schulprojektarbeit – keine Anlageberatung und keine Empfehlung für andere.
+          </p>
+        </div>
+
+        <div data-reveal>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:1.1rem">
+            <li style="border-top:1px solid rgba(255,253,249,.18);padding-top:1rem">
+              <div style="font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)">Was sicher ist</div>
+              <p style="margin:.35rem 0 0;color:rgba(255,253,249,.9)">Kosten und Steuern wirken immer – deshalb sind sie die ersten Stellschrauben.</p>
+            </li>
+            <li style="border-top:1px solid rgba(255,253,249,.18);padding-top:1rem">
+              <div style="font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)">Was wahrscheinlich ist</div>
+              <p style="margin:.35rem 0 0;color:rgba(255,253,249,.9)">Ein breiter Welt-ETF hat historisch über 30 Jahre fast immer eine positive nominale Rendite geliefert – garantiert ist das nicht.</p>
+            </li>
+            <li style="border-top:1px solid rgba(255,253,249,.18);padding-top:1rem">
+              <div style="font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)">Was ich entscheiden muss</div>
+              <p style="margin:.35rem 0 0;color:rgba(255,253,249,.9)">Wie viel Unsicherheit ich aushalte – und ob ich im Crash stillhalte.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WEITERLESEN ================= -->
+  <section class="section-tight">
+    <div class="wrap">
+      <h2 class="eyebrow" data-reveal>Vertiefung</h2>
+      <div class="grid g3" style="margin-top:1.2rem">
+        <a class="card" href="rechner.html" data-reveal style="text-decoration:none;color:inherit;display:block">
+          <p class="c-label">Rechner</p>
+          <h3 style="font-size:1.05rem;font-family:var(--sans);font-weight:650;line-height:1.35">Zinseszins selbst testen</h3>
+          <p class="muted" style="font-size:.88rem;margin-top:.4rem">Sparrate, Dauer, Rendite und Kosten verändern – in Echtzeit.</p>
+        </a>
+        <a class="card" href="vergleich.html" data-reveal style="text-decoration:none;color:inherit;display:block">
+          <p class="c-label">Vergleich</p>
+          <h3 style="font-size:1.05rem;font-family:var(--sans);font-weight:650;line-height:1.35">ETF oder Förderdepot?</h3>
+          <p class="muted" style="font-size:.88rem;margin-top:.4rem">Modellrechnung über 40 Jahre mit drei Steuerannahmen.</p>
+        </a>
+        <a class="card" href="quellen.html" data-reveal style="text-decoration:none;color:inherit;display:block">
+          <p class="c-label">Nachweis</p>
+          <h3 style="font-size:1.05rem;font-family:var(--sans);font-weight:650;line-height:1.35">Quellen &amp; Methodik</h3>
+          <p class="muted" style="font-size:.88rem;margin-top:.4rem">Alle Belege mit Datum, Annahmen und KI-Hinweis.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-title">Projektarbeit Altersvorsorge</div>
+        <p style="font-size:.9rem;max-width:38ch">
+          Thema 4: Selbstvorsorgen mit dem ETF-Sparplan. Erstellt im Rahmen des
+          Wirtschaftslehreunterrichts, Klasse HIE1A.
+        </p>
+        <p style="font-size:.8rem;margin-top:1rem">
+          Stand der Zahlen: November 2026 · Abgabe: 15.12.2026
+        </p>
+      </div>
+      <div class="foot-col">
+        <p class="foot-head">Seiten</p>
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="rechner.html">Zinseszins-Rechner</a></li>
+          <li><a href="vergleich.html">Produktvergleich</a></li>
+          <li><a href="quellen.html">Quellen</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <p class="foot-head">Hinweis</p>
+        <ul>
+          <li>Keine Anlageberatung</li>
+          <li>Modellrechnungen, keine Prognosen</li>
+          <li>KI-Nutzung dokumentiert</li>
+          <li><a href="quellen.html#ki">Zur KI-Erklärung</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 · Schulprojekt, nicht zur Veröffentlichung bestimmt</span>
+      <span>Alle Beträge in Euro, gerundet</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

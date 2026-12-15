@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zinseszins-Rechner – Projektarbeit Altersvorsorge</title>
+<meta name="description" content="Interaktiver Zinseszins-Rechner für ETF-Sparpläne: Sparrate, Dauer, Rendite, Kosten und Steuern verändern und den Effekt sofort sehen.">
+<meta name="theme-color" content="#0f1e1a">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f1e1a'/%3E%3Cpath d='M14 44 L26 32 L34 40 L50 20' stroke='%23b04e26' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">AV</span>
+      <span class="brand-text"><span>Altersvorsorge</span><em>Projektarbeit Wirtschaftslehre</em></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav"><span aria-hidden="true"></span> Menü</button>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="index.html">Start</a>
+      <a href="rechner.html">Rechner</a>
+      <a href="vergleich.html">Vergleich</a>
+      <a href="quellen.html">Quellen</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Start</a><span>/</span>Rechner</p>
+      <p class="eyebrow">Aufgabe 2 · Vertiefung</p>
+      <h1>Der Zinseszins, zum Anfassen</h1>
+      <p class="lede measure" style="margin-top:1rem">
+        Verändere Sparrate, Dauer, Rendite und Kosten und beobachte, wie sich der
+        Endwert verändert. Alle Werte berechnen sich sofort neu – ohne Server,
+        ohne Übertragung.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= RECHNER ================= -->
+  <section>
+    <div class="wrap">
+      <div class="calc" id="calc">
+
+        <!-- Steuerung -->
+        <div class="controls">
+          <h2 style="font-family:var(--sans);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:1.4rem">
+            Einstellungen
+          </h2>
+
+          <div class="ctrl">
+            <label for="c-monthly">Monatliche Sparrate <output id="v-monthly" for="c-monthly">100 €</output></label>
+            <input type="range" id="c-monthly" min="0" max="500" step="5" value="100">
+            <p class="hint">0 bis 500 € · typische Jugendsparraten liegen bei 25–100 €</p>
+          </div>
+
+          <div class="ctrl">
+            <label for="c-start">Startkapital <output id="v-start" for="c-start">0 €</output></label>
+            <input type="range" id="c-start" min="0" max="50000" step="500" value="0">
+            <p class="hint">Einmalige Anlage zu Beginn</p>
+          </div>
+
+          <div class="ctrl">
+            <label for="c-years">Anlagedauer <output id="v-years" for="c-years">45 Jahre</output></label>
+            <input type="range" id="c-years" min="5" max="50" step="1" value="45">
+            <p class="hint">Vom Berufseinstieg bis zur Regelaltersgrenze</p>
+          </div>
+
+          <div class="ctrl">
+            <label for="c-rate">Rendite p. a. <output id="v-rate" for="c-rate">5,0 %</output></label>
+            <input type="range" id="c-rate" min="1" max="9" step="0.1" value="5">
+            <p class="hint">Bruttorendite vor Kosten · 5 % ist eine konservative Modellannahme</p>
+          </div>
+
+          <div class="ctrl">
+            <label for="c-ter">Jahreskosten <output id="v-ter" for="c-ter">0,20 %</output></label>
+            <input type="range" id="c-ter" min="0" max="2" step="0.05" value="0.2">
+            <p class="hint">ETF: 0,05–0,25 % · aktive Fonds: 1,0–2,0 %</p>
+          </div>
+
+          <div class="ctrl" style="padding-top:.6rem;border-top:1px solid var(--line-soft)">
+            <label class="switch" for="c-tax">
+              <input type="checkbox" id="c-tax" checked>
+              <span class="track" aria-hidden="true"></span>
+              <span>Steuern bei Auszahlung abziehen</span>
+            </label>
+            <p class="hint" style="margin-left:0">
+              26,375 % auf 70 % des Gewinns (nach Teilfreistellung), abzüglich 1.000 € Freibetrag
+            </p>
+          </div>
+        </div>
+
+        <!-- Ergebnisse -->
+        <div>
+          <div class="output-grid">
+            <div class="out">
+              <div class="o-label">Depotwert (brutto)</div>
+              <div class="o-value acc" id="o-fv">184.582 €</div>
+              <div class="o-sub">vor Steuern</div>
+            </div>
+            <div class="out">
+              <div class="o-label">Eingezahlt</div>
+              <div class="o-value" id="o-paid">54.000 €</div>
+              <div class="o-sub">eigene Beiträge</div>
+            </div>
+            <div class="out">
+              <div class="o-label">Erträge</div>
+              <div class="o-value" id="o-gain">+130.582 €</div>
+              <div class="o-sub">Zins und Zinseszins</div>
+            </div>
+          </div>
+
+          <div class="output-grid cols2" style="margin-top:.6rem">
+            <div class="out">
+              <div class="o-label">Steuer bei Verkauf</div>
+              <div class="o-value" style="font-size:1.4rem" id="o-tax">−23.924 €</div>
+              <div class="o-sub">Abgeltungsteuer inkl. Soli</div>
+            </div>
+            <div class="out">
+              <div class="o-label">Netto-Endwert</div>
+              <div class="o-value" style="font-size:1.4rem" id="o-net">160.658 €</div>
+              <div class="o-sub">das bleibt nach Steuern</div>
+            </div>
+          </div>
+
+          <div class="chart-card" style="margin-top:1.4rem">
+            <div class="chart-head">
+              <div>
+                <h3>Verlauf Jahr für Jahr</h3>
+                <div class="sub">Zeiger bewegen für Details</div>
+              </div>
+              <div class="legend">
+                <span><i style="background:#5f7069"></i>Eingezahlt</span>
+                <span><i style="background:#b04e26"></i>Depotwert</span>
+              </div>
+            </div>
+            <div class="chart" id="c-chart"></div>
+          </div>
+
+          <div style="margin-top:1.2rem">
+            <div class="d-flex" style="display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:.4rem">
+              <span style="font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-mute)">Zusammensetzung des Endwerts</span>
+            </div>
+            <div class="share" id="o-share"></div>
+            <p class="muted" style="font-size:.78rem;margin-top:.5rem">
+              Grau: eigene Einzahlungen · Grün: Erträge · Rost: Steueranteil
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= SZENARIEN ================= -->
+  <section>
+    <div class="wrap">
+      <div class="split">
+        <div data-reveal>
+          <p class="eyebrow">Vergleich</p>
+          <h2 style="font-size:clamp(1.5rem,3vw,2.1rem)">Nur die Dauer ändern – sonst nichts</h2>
+          <p>
+            Die folgende Tabelle nutzt genau die Einstellungen oben und variiert
+            ausschließlich die Anlagedauer. Sie zeigt, dass der Zuwachs nicht linear
+            verläuft: Jedes zusätzliche Jahr bringt mehr als das vorherige.
+          </p>
+          <p class="muted" style="font-size:.9rem">
+            Wer die Dauer halbiert, verliert nicht die Hälfte des Ergebnisses,
+            sondern den größten Teil.
+          </p>
+        </div>
+        <div class="table-wrap" id="c-scenarios" data-reveal>
+          <!-- per JavaScript gefüllt -->
+        </div>
+      </div>
+
+      <div class="card" id="c-early" style="margin-top:2.4rem" data-reveal>
+        <!-- per JavaScript gefüllt -->
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= ANNAHMEN ================= -->
+  <section>
+    <div class="wrap">
+      <div class="split">
+        <div data-reveal>
+          <p class="eyebrow">Methodik</p>
+          <h2 style="font-size:clamp(1.5rem,3vw,2.1rem)">Wie der Rechner rechnet</h2>
+          <p>
+            Der Rechner verzinst monatlich mit dem aus der Jahresrendite abgeleiteten
+            Monatszins:
+          </p>
+          <div style="background:var(--white);border:1px solid var(--line-soft);padding:1rem 1.2rem;margin:1.1rem 0;overflow-x:auto">
+            <span class="num" style="white-space:nowrap">i = (1 + r<sub>netto</sub>)<sup>1/12</sup> − 1</span>
+          </div>
+          <p>
+            Die Jahresrendite wird um die Kosten reduziert:
+            <span class="num">r<sub>netto</sub> = (1 + r<sub>brutto</sub>) · (1 − Kosten) − 1</span>.
+            Die Einzahlungen erfolgen am Monatsende (nachschüssig).
+          </p>
+          <p>
+            Die Steuer wird vereinfacht auf den gesamten Gewinn am Laufzeitende
+            berechnet: 26,375 % (Abgeltungsteuer plus Solidaritätszuschlag) auf
+            70 % des Gewinns, weil 30 % der Erträge eines Aktienfonds nach
+            <strong>§ 20 InvStG</strong> teilfreigestellt sind. Der Sparerpauschbetrag von
+            1.000 € wird einmal abgezogen.
+          </p>
+        </div>
+
+        <div data-reveal>
+          <div class="card">
+            <p class="c-label">Was der Rechner bewusst weglässt</p>
+            <ul style="padding-left:1.1rem;font-size:.93rem">
+              <li style="margin-bottom:.55rem"><strong>Inflation.</strong> Alle Werte sind nominal. Bei 2 % Inflation entsprechen 196.000 € in 45 Jahren etwa 80.400 € heutiger Kaufkraft.</li>
+              <li style="margin-bottom:.55rem"><strong>Reihenfolgerisiko.</strong> Die Entnahmephase im Ruhestand ist nicht modelliert.</li>
+              <li style="margin-bottom:.55rem"><strong>Steueränderungen.</strong> Steuersätze und Freibeträge sind politisch, nicht mathematisch.</li>
+              <li style="margin-bottom:0"><strong>Vorabpauschale.</strong> Sie fällt jährlich auf thesaurierende ETFs an und ist hier nicht abgebildet.</li>
+            </ul>
+          </div>
+          <p class="note teal" style="margin-top:1.2rem">
+            <span class="n-label">Realitätscheck</span>
+            Nominale Millionenbeträge täuschen. Wichtiger als der Endwert ist die
+            Frage, welche Kaufkraft er im Alter hat – und ob man bis dahin durchhält.
+          </p>
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top:2.4rem" data-reveal>
+        <table>
+          <caption>Nominalwert und Kaufkraft im Vergleich (2 % Inflation) · Stand November 2026</caption>
+          <thead>
+            <tr><th>Anlagedauer</th><th class="r">Nominal</th><th class="r">In heutiger Kaufkraft</th><th class="r">Kaufkraftverlust</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>15 Jahre</td><td class="r">26.500 €</td><td class="r">19.700 €</td><td class="r t-bad">−26 %</td></tr>
+            <tr><td>30 Jahre</td><td class="r">81.500 €</td><td class="r">45.000 €</td><td class="r t-bad">−45 %</td></tr>
+            <tr><td>45 Jahre</td><td class="r">196.000 €</td><td class="r">80.400 €</td><td class="r t-bad">−59 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="font-size:.8rem;margin-top:.7rem">
+        Eigene Berechnung: Endwert ÷ 1,02<sup>Jahre</sup>. 100 €/Monat, 5 % p. a., vor Kosten und Steuern.
+      </p>
+
+      <div style="margin-top:2.6rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <a class="btn" href="index.html#aufgabe-2"><span class="arrow" aria-hidden="true">←</span> Zurück zu Aufgabe 2</a>
+        <a class="btn ghost" href="vergleich.html">Weiter zum Produktvergleich <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-title">Projektarbeit Altersvorsorge</div>
+        <p style="font-size:.9rem;max-width:38ch">Thema 4: Selbstvorsorgen mit dem ETF-Sparplan. Klasse HIE1A, Wirtschaftslehre.</p>
+        <p style="font-size:.8rem;margin-top:1rem">Stand der Zahlen: November 2026 · Abgabe: 15.12.2026</p>
+      </div>
+      <div class="foot-col">
+        <p class="foot-head">Seiten</p>
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="rechner.html">Zinseszins-Rechner</a></li>
+          <li><a href="vergleich.html">Produktvergleich</a></li>
+          <li><a href="quellen.html">Quellen</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <p class="foot-head">Hinweis</p>
+        <ul>
+          <li>Keine Anlageberatung</li>
+          <li>Modellrechnungen, keine Prognosen</li>
+          <li>KI-Nutzung dokumentiert</li>
+          <li><a href="quellen.html#ki">Zur KI-Erklärung</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 · Schulprojekt, nicht zur Veröffentlichung bestimmt</span>
+      <span>Alle Beträge in Euro, gerundet</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

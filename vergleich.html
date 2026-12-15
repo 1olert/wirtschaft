@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ETF oder Altersvorsorgedepot? – Projektarbeit Altersvorsorge</title>
+<meta name="description" content="Modellrechnung über 40 Jahre: ETF-Sparplan gegen das geförderte Altersvorsorgedepot ab 2027 – mit Zulagen, Kosten und drei Steuerannahmen.">
+<meta name="theme-color" content="#0f1e1a">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f1e1a'/%3E%3Cpath d='M14 44 L26 32 L34 40 L50 20' stroke='%23b04e26' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">AV</span>
+      <span class="brand-text"><span>Altersvorsorge</span><em>Projektarbeit Wirtschaftslehre</em></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav"><span aria-hidden="true"></span> Menü</button>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="index.html">Start</a>
+      <a href="rechner.html">Rechner</a>
+      <a href="vergleich.html">Vergleich</a>
+      <a href="quellen.html">Quellen</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Start</a><span>/</span>Vergleich</p>
+      <p class="eyebrow">Aufgabe 4 · Vertiefung</p>
+      <h1>Zwei Wege, ein Ziel</h1>
+      <p class="lede measure" style="margin-top:1rem">
+        Der ungeförderte ETF-Sparplan und das geförderte Altersvorsorgedepot ab 2027
+        investieren ähnlich – aber sie unterscheiden sich bei Förderung, Kosten,
+        Steuern und Verfügbarkeit. Diese Seite rechnet beide über 40 Jahre durch.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= PRODUKTE ================= -->
+  <section class="section-tight">
+    <div class="wrap">
+      <div class="grid g2">
+        <div class="card" data-reveal>
+          <p class="c-label">Variante A</p>
+          <h2 class="h-sm">ETF-Sparplan</h2>
+          <p style="font-size:.94rem">
+            Ein normales Wertpapierdepot. Monatlich wird ein breiter Indexfonds gekauft.
+            Keine Förderung, keine Bindung, keine Garantie. Kosten typischerweise
+            0,05–0,25 % pro Jahr.
+          </p>
+          <div class="bars" style="margin-top:1.2rem">
+            <div class="bar-row"><span>Flexibilität</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="v">hoch</span></div>
+            <div class="bar-row"><span>Kosten</span><span class="bar-track"><span class="bar-fill" style="width:10%"></span></span><span class="v">sehr niedrig</span></div>
+            <div class="bar-row"><span>Förderung</span><span class="bar-track"><span class="bar-fill alt" style="width:0%"></span></span><span class="v">keine</span></div>
+          </div>
+        </div>
+
+        <div class="card dark" data-reveal>
+          <p class="c-label">Variante B</p>
+          <h2 class="h-sm">Altersvorsorgedepot ab 2027</h2>
+          <p style="font-size:.94rem;color:rgba(255,253,249,.8)">
+            Gefördertes Depot mit Aktienfonds. Bis zu 540 € Zulage im Jahr, Kostendeckel
+            von 1 %, Auszahlung frühestens mit 65. Optional mit Garantieprodukt
+            (80 % oder 100 % des Eingezahlten).
+          </p>
+          <div class="bars" style="margin-top:1.2rem">
+            <div class="bar-row"><span style="color:rgba(255,253,249,.75)">Flexibilität</span><span class="bar-track" style="background:rgba(255,253,249,.15)"><span class="bar-fill" style="width:15%;background:var(--gold)"></span></span><span class="v" style="color:var(--white)">gering</span></div>
+            <div class="bar-row"><span style="color:rgba(255,253,249,.75)">Kosten</span><span class="bar-track" style="background:rgba(255,253,249,.15)"><span class="bar-fill" style="width:55%;background:var(--gold)"></span></span><span class="v" style="color:var(--white)">max. 1 %</span></div>
+            <div class="bar-row"><span style="color:rgba(255,253,249,.75)">Förderung</span><span class="bar-track" style="background:rgba(255,253,249,.15)"><span class="bar-fill" style="width:85%;background:var(--gold)"></span></span><span class="v" style="color:var(--white)">bis 540 €</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= FÖRDERUNG ================= -->
+  <section>
+    <div class="wrap">
+      <div class="split">
+        <div data-reveal>
+          <p class="eyebrow">Schritt 1</p>
+          <h2 style="font-size:clamp(1.5rem,3vw,2.1rem)">Wie viel gibt der Staat dazu?</h2>
+          <p>
+            Die Zulage ist gestaffelt und nicht linear. Bis 360 € Eigenbeitrag gibt es
+            50 Cent pro Euro, danach 25 Cent – bis maximal 1.800 €. Wer mehr einzahlt,
+            bekommt für den übersteigenden Betrag keine zusätzliche Grundzulage.
+          </p>
+          <p>
+            Daraus folgt eine wichtige Erkenntnis: Die <strong>Förderquote sinkt mit
+            steigendem Beitrag</strong>. Bei 360 € sind es 50 %, bei 1.800 € nur noch 30 %.
+            Trotzdem ist der <em>absolute</em> Zuschlag bei 1.800 € am höchsten.
+          </p>
+          <div class="table-wrap" style="margin-top:1.2rem">
+            <table>
+              <caption>Grundzulage nach Eigenbeitrag · Stand November 2026</caption>
+              <thead><tr><th class="r">Eigenbeitrag</th><th class="r">Zulage</th><th class="r">Quote</th></tr></thead>
+              <tbody>
+                <tr><td class="r">120 €</td><td class="r">60 €</td><td class="r t-good">50 %</td></tr>
+                <tr><td class="r">360 €</td><td class="r">180 €</td><td class="r t-good">50 %</td></tr>
+                <tr><td class="r">600 €</td><td class="r">240 €</td><td class="r">40 %</td></tr>
+                <tr><td class="r">1.200 €</td><td class="r">390 €</td><td class="r">32,5 %</td></tr>
+                <tr class="row-em"><td class="r">1.800 €</td><td class="r">540 €</td><td class="r">30 %</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card" data-reveal>
+          <p class="c-label">Interaktiv</p>
+          <h2 class="h-sm" style="font-size:1.1rem">Eigener Jahresbeitrag</h2>
+          <div class="ctrl" style="margin-top:1.2rem">
+            <label for="s-year">Eigenbeitrag pro Jahr <output id="v-year" for="s-year">1.800 €</output></label>
+            <input type="range" id="s-year" min="120" max="1800" step="60" value="1800">
+            <p class="muted" style="font-size:.76rem;margin:.4rem 0 0">Mindestbeitrag 120 € pro Jahr. Darüber hinausgehende Beträge werden nicht zusätzlich bezuschusst.</p>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.2rem">
+            <div>
+              <div class="muted" style="font-size:.7rem;letter-spacing:.12em;text-transform:uppercase">Zulage</div>
+              <div style="font-family:var(--serif);font-size:1.55rem" id="s-zulage">540 €</div>
+            </div>
+            <div>
+              <div class="muted" style="font-size:.7rem;letter-spacing:.12em;text-transform:uppercase">Quote</div>
+              <div style="font-family:var(--serif);font-size:1.55rem" id="s-quote">30,0 %</div>
+            </div>
+          </div>
+          <div style="margin-top:1.1rem;padding-top:1.1rem;border-top:1px solid var(--line-soft)">
+            <div class="muted" style="font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.4rem">Im Depot pro Jahr</div>
+            <div style="font-family:var(--serif);font-size:2rem" id="s-out">2.340 €</div>
+          </div>
+          <div style="height:8px;background:var(--paper-3);margin-top:1rem;position:relative">
+            <div id="s-bar" style="position:absolute;inset:0 auto 0 0;background:var(--teal);width:23%;transition:width .3s var(--ease)"></div>
+          </div>
+          <p class="muted" style="font-size:.76rem;margin-top:.45rem" id="s-bar-label">Staatsanteil 23 %</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= MODELLRECHNUNG ================= -->
+  <section>
+    <div class="wrap">
+      <div data-reveal>
+        <p class="eyebrow">Schritt 2</p>
+        <h2 style="font-size:clamp(1.5rem,3vw,2.1rem)">Die Modellrechnung: 40 Jahre, 1.800 € im Jahr</h2>
+        <p class="measure">
+          Beide Varianten erhalten denselben Bruttorendite-Annahmen (5 % p. a.), unterscheiden
+          sich aber bei Kosten und Besteuerung. Das Depot bekommt zusätzlich 540 € Zulage
+          pro Jahr. Alle Werte sind gerundet und nominal.
+        </p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:1.8rem" data-reveal>
+        <table>
+          <caption>Modellvergleich · 40 Jahre · 5 % Bruttorendite · Stand November 2026</caption>
+          <thead>
+            <tr><th style="width:34%">Position</th><th>ETF-Sparplan</th><th>Altersvorsorgedepot</th></tr>
+          </thead>
+          <tbody id="cmp-body">
+            <!-- per JavaScript gefüllt -->
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid g3" style="margin-top:1.6rem">
+        <div class="card" data-reveal>
+          <p class="c-label">Effektive Netto-Rendite</p>
+          <p class="num" style="font-size:.95rem;line-height:1.9" id="cmp-irr">–</p>
+          <p class="muted" style="font-size:.78rem;margin-top:.6rem">
+            Interner Zinsfuß nach Steuern und Kosten, auf den Eigenbeitrag von 1.800 €/Jahr.
+          </p>
+        </div>
+        <div class="card" data-reveal>
+          <p class="c-label">Was die Zahlen sagen</p>
+          <p style="font-size:.93rem">
+            Die Zulage wirkt wie eine Sofortrendite von 30 %. Der Kostendeckel von 1 %
+            und die volle Versteuerung der Auszahlung kosten über 40 Jahre jedoch
+            einen erheblichen Teil dieses Vorteils.
+          </p>
+        </div>
+        <div class="card" data-reveal>
+          <p class="c-label">Entscheidend ist der Steuersatz</p>
+          <p style="font-size:.93rem">
+            Wer im Alter einen niedrigen Grenzsteuersatz hat, gewinnt mit dem Depot.
+            Wer später hohe Renten und weitere Einkünfte hat, fährt mit dem ETF besser.
+          </p>
+        </div>
+      </div>
+
+      <p class="note" style="margin-top:1.8rem" data-reveal>
+        <span class="n-label">Wichtig für die Einordnung</span>
+        Die Modellrechnung ist eine <strong>Vergleichsrechnung, keine Prognose</strong>.
+        Sie unterstellt konstante Renditen, unveränderte Steuersätze und eine
+        Einmalauszahlung. In der Realität entscheiden Auszahlungsform (Rente oder
+        Kapital), Laufzeit und persönliche Lebenssituation über das Ergebnis.
+      </p>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= FÜR WEN ================= -->
+  <section>
+    <div class="wrap">
+      <div data-reveal>
+        <p class="eyebrow">Schritt 3</p>
+        <h2 style="font-size:clamp(1.5rem,3vw,2.1rem)">Welches Produkt passt zu wem?</h2>
+        <p class="measure">
+          Eine pauschale Empfehlung wäre unseriös. Entscheidend sind drei Fragen:
+          Wie hoch ist das Einkommen, wie viel Flexibilität brauche ich – und wie
+          sicher ist mein Arbeitsleben?
+        </p>
+      </div>
+
+      <div class="grid g3" style="margin-top:2rem">
+        <div class="card" data-reveal>
+          <p class="c-label">Typ 1</p>
+          <h3 style="font-size:1.15rem">Schülerin / Auszubildender</h3>
+          <p style="font-size:.92rem">
+            Geringes Einkommen, langer Horizont, kaum Rücklagen. Hier zählt jede Zulage,
+            weil der Staatsanteil relativ zum eigenen Beitrag hoch ist.
+          </p>
+          <p style="font-size:.92rem;margin-top:.8rem">
+            <strong>Eher:</strong> kleiner ETF-Sparplan für die Routine,
+            Altersvorsorgedepot ab 2027 mit 120–600 €, um Zulage und
+            Berufseinsteigerbonus zu sichern.
+          </p>
+        </div>
+        <div class="card" data-reveal>
+          <p class="c-label">Typ 2</p>
+          <h3 style="font-size:1.15rem">Berufseinsteiger mit mittlerem Einkommen</h3>
+          <p style="font-size:.92rem">
+            Regelaltersgrenze weit entfernt, aber Flexibilität wichtig – Umzug,
+            Weiterbildung, Familiengründung. Bindung bis 65 ist ein echter Nachteil.
+          </p>
+          <p style="font-size:.92rem;margin-top:.8rem">
+            <strong>Eher:</strong> ETF als Kern, Depot mit 1.800 € für die volle Zulage,
+            betriebliche Vorsorge prüfen.
+          </p>
+        </div>
+        <div class="card" data-reveal>
+          <p class="c-label">Typ 3</p>
+          <h3 style="font-size:1.15rem">Familie mit Kindern</h3>
+          <p style="font-size:.92rem">
+            Kinderzulage bis 300 € pro Kind und Jahr verändert die Rechnung deutlich.
+            Bei zwei Kindern kann die Förderung die Kostenbelastung überkompensieren.
+          </p>
+          <p style="font-size:.92rem;margin-top:.8rem">
+            <strong>Eher:</strong> Depot voll ausschöpfen, ETF ergänzend für
+            Flexibilität und Notfälle.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= KOMBINATION ================= -->
+  <section>
+    <div class="wrap">
+      <div class="split">
+        <div data-reveal>
+          <p class="eyebrow">Schritt 4</p>
+          <h2 style="font-size:clamp(1.5rem,3vw,2.1rem)">Nicht entweder – sondern gestaffelt</h2>
+          <p>
+            Die drei Säulen sind keine Alternativen, sondern Bausteine mit unterschiedlichen
+            Aufgaben. Die gesetzliche Rente liefert lebenslange Grundsicherung und
+            Erwerbsminderungsschutz. Die betriebliche Vorsorge bringt Arbeitgeberzuschuss.
+            Die private Vorsorge schließt die Lücke.
+          </p>
+          <p>
+            Innerhalb der privaten Vorsorge ist eine <strong>Reihenfolge</strong> sinnvoll:
+            zuerst Liquidität, dann Förderung, dann Flexibilität.
+          </p>
+          <ol class="steps" style="margin-top:1.4rem">
+            <li>
+              <h3>Rücklage</h3>
+              <p>Drei Monatsausgaben auf Tagesgeld. Sie ist keine Vorsorge, sondern die
+                 Voraussetzung dafür, dass Vorsorge nicht ständig unterbrochen wird.</p>
+            </li>
+            <li>
+              <h3>Geförderter Kern</h3>
+              <p>Altersvorsorgedepot mit 1.800 € im Jahr, solange die Zulage maximal ist.
+                 Das ist der Teil, den man nicht selbst erwirtschaften muss.</p>
+            </li>
+            <li>
+              <h3>Flexibler Mantel</h3>
+              <p>ETF-Sparplan für alles, was vor 65 verfügbar sein soll – oder für
+                 Sparraten oberhalb der Fördergrenze.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div data-reveal>
+          <div class="card">
+            <p class="c-label">Vergleich der Bindungen</p>
+            <table style="min-width:0;font-size:.9rem">
+              <thead><tr><th>Baustein</th><th>Gebunden bis</th></tr></thead>
+              <tbody>
+                <tr><td>Gesetzliche Rente</td><td>Regelaltersgrenze</td></tr>
+                <tr><td>Betriebsrente</td><td>je nach Vertrag</td></tr>
+                <tr><td>Altersvorsorgedepot</td><td>65 Jahre</td></tr>
+                <tr><td>ETF-Sparplan</td><td>keine Bindung</td></tr>
+                <tr><td>Tagesgeld</td><td>täglich</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note teal" style="margin-top:1.2rem">
+            <span class="n-label">Merksatz</span>
+            Je länger die Bindung, desto höher darf die Förderung sein – aber nur,
+            wenn man sich sicher ist, das Geld nicht vorher zu brauchen.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ================= RISIKEN DES DEPOTS ================= -->
+  <section>
+    <div class="wrap">
+      <p class="eyebrow" data-reveal>Schritt 5</p>
+      <h2 data-reveal style="font-size:clamp(1.5rem,3vw,2.1rem)">Wo das Depot trotz Förderung riskant bleibt</h2>
+
+      <div class="acc" style="margin-top:1.6rem" data-reveal>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="true" aria-controls="q1">
+            Was passiert, wenn ich den Vertrag vorzeitig auflöse?
+            <span class="ic" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel open" id="q1"><div><div class="acc-inner">
+            <p>Eine vorzeitige Auflösung gilt als <strong>förderschädlich</strong>: Die
+            erhaltenen Zulagen müssen zurückgezahlt werden, die Erträge werden
+            nachversteuert. Damit ist das Depot kein Notgroschen, sondern eine echte
+            Langfristbindung. Genau deshalb steht die Rücklage in der Reihenfolge vor
+            der Förderung.</p>
+          </div></div></div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="q2">
+            Bringt ein Garantieprodukt mehr Sicherheit – oder weniger Rendite?
+            <span class="ic" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel" id="q2"><div><div class="acc-inner">
+            <p>Das Depot kann mit 80 % oder 100 % Kapitalgarantie abgeschlossen werden.
+            Die Garantie kostet Rendite, weil ein Teil des Vermögens sicher angelegt
+            werden muss. Wer 40 Jahre Zeit hat, braucht sie in der Regel nicht;
+            wer kurz vor der Auszahlung steht, kann sie sinnvoll finden.</p>
+          </div></div></div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="q3">
+            Warum ist die fehlende Teilfreistellung ein Nachteil?
+            <span class="ic" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel" id="q3"><div><div class="acc-inner">
+            <p>Beim normalen ETF-Sparplan bleiben 30 % der Erträge steuerfrei. Beim
+            geförderten Depot gilt das nicht: Die gesamte Leistung aus dem geförderten
+            Teil wird mit dem persönlichen Steuersatz versteuert. Bei einem Grenzsteuersatz von 25 %
+            bedeutet das rund 25 % auf alles – statt 18,46 % auf den Gewinn.</p>
+          </div></div></div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="q4">
+            Ist das Depot erblich?
+            <span class="ic" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel" id="q4"><div><div class="acc-inner">
+            <p>Das Altersvorsorgedepot ist vererbbar, aber nicht in jedem Fall
+            vollständig förderunschädlich. Beim ETF-Sparplan gibt es diese Einschränkung
+            nicht – das Depot gehört dem Anleger ohne Bindung. Für Familien kann das
+            ein Argument für den flexiblen Teil sein.</p>
+          </div></div></div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="q5">
+            Was war das Problem der Riester-Rente?
+            <span class="ic" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel" id="q5"><div><div class="acc-inner">
+            <p>Riester kombinierte hohe Abschlusskosten mit einer Beitragsgarantie. Die
+            Garantie zwang die Anbieter in Zinsprodukte, die dauerhaft niedrige Renditen
+            lieferten. Für junge Sparer bedeutete das: jahrelang Kosten zahlen, bevor
+            der Vertrag überhaupt im Plus war. Das neue Depot setzt hier mit
+            Kostendeckel und flexiblerer Anlage an.</p>
+          </div></div></div>
+        </div>
+      </div>
+
+      <div class="pc" style="margin-top:2.4rem" data-reveal>
+        <div class="pro">
+          <h3><span class="sign" aria-hidden="true">+</span> Altersvorsorgedepot</h3>
+          <ul>
+            <li>Bis zu 540 € Zulage plus 200 € Bonus plus Kinderzulage</li>
+            <li>Kostendeckel von 1 % pro Jahr</li>
+            <li>ETF-Sparen ohne Garantiepflicht möglich</li>
+            <li>Steuerfreie Ansparphase, Besteuerung erst im Alter</li>
+            <li>Staatliche Förderung belohnt Disziplin</li>
+          </ul>
+        </div>
+        <div class="con">
+          <h3><span class="sign" aria-hidden="true">−</span> Altersvorsorgedepot</h3>
+          <ul>
+            <li>Gebunden bis 65, förderschädlich bei Kündigung</li>
+            <li>Volle Auszahlung wird versteuert, keine Teilfreistellung</li>
+            <li>Höhere Kosten als ein Direktdepot</li>
+            <li>Regeln können sich politisch ändern</li>
+            <li>Weniger flexibel bei Jobwechsel und Notfällen</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:2.6rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <a class="btn" href="index.html#aufgabe-4"><span class="arrow" aria-hidden="true">←</span> Zurück zu Aufgabe 4</a>
+        <a class="btn ghost" href="quellen.html">Weiter zu den Quellen <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-title">Projektarbeit Altersvorsorge</div>
+        <p style="font-size:.9rem;max-width:38ch">Thema 4: Selbstvorsorgen mit dem ETF-Sparplan. Klasse HIE1A, Wirtschaftslehre.</p>
+        <p style="font-size:.8rem;margin-top:1rem">Stand der Zahlen: November 2026 · Abgabe: 15.12.2026</p>
+      </div>
+      <div class="foot-col">
+        <p class="foot-head">Seiten</p>
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="rechner.html">Zinseszins-Rechner</a></li>
+          <li><a href="vergleich.html">Produktvergleich</a></li>
+          <li><a href="quellen.html">Quellen</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <p class="foot-head">Hinweis</p>
+        <ul>
+          <li>Keine Anlageberatung</li>
+          <li>Modellrechnungen, keine Prognosen</li>
+          <li>KI-Nutzung dokumentiert</li>
+          <li><a href="quellen.html#ki">Zur KI-Erklärung</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 · Schulprojekt, nicht zur Veröffentlichung bestimmt</span>
+      <span>Alle Beträge in Euro, gerundet</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
